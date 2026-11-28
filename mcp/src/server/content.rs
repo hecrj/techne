@@ -35,7 +35,7 @@ impl From<serde_json::Value> for Content {
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
-#[serde(tag = "type", rename_all = "camelCase")]
+#[serde(tag = "type", rename_all = "camelCase", rename_all_fields = "camelCase")]
 pub enum Unstructured {
     Text {
         text: String,
